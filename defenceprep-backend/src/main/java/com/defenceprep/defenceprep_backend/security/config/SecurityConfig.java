@@ -63,7 +63,8 @@ public class SecurityConfig {
 
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/auth/**",
-                                "api/admin/exams/**").permitAll()
+                                "api/admin/exams/**",
+                                "api/admin/papers/**").permitAll()
                         .anyRequest().authenticated())
 
                 .authenticationProvider(authenticationProvider())
